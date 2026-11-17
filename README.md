@@ -10,18 +10,19 @@
 
 <p>Kate, passionate about creating visual content and equally enjoy solving logic tasks and optimization challenges.</p> 
 
-<p>For three amazing years, I worked as a <b>2D artist</b> at a game-dev outsourcing studio. After that, I spent two exciting years as a <b>no-code developer</b>. But something was always missing. Eventually, I found the perfect balance in frontend development, and for now, I’ve been working as a <b>web games frontend developer</b> for two years.</p>
+<p>For three amazing years, I worked as a <b>2D artist</b> at a game-dev outsourcing studio. After that, I spent two exciting years as a <b>no-code developer</b>. But something was always missing. Eventually, I found the perfect balance in frontend development, and now I'm working as a <b>web games frontend developer</b>.</p>
 
 <div align="center">
 
-  ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) 
  ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) 
  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
- ![JQuery](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
- ![Pug](https://img.shields.io/badge/Pug-E3C29B?style=for-the-badge&logo=pug&logoColor=black) 
+ ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) 
+ ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+ ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
- ![SCSS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white) 
  ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
+ ![SCSS](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white) 
+ ![Pug](https://img.shields.io/badge/Pug-E3C29B?style=for-the-badge&logo=pug&logoColor=black) 
  
 </div>
 
